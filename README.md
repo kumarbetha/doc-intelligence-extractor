@@ -10,6 +10,7 @@ Processing heterogeneous business documents (invoices, MSAs, financial statement
 
 ## Live Demo & Screenshots
 
+- **One-Click Cloud Deploy (FastAPI + Docker):** [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/kumarbetha/doc-intelligence-extractor) (uses `render.yaml` with `LLM_PROVIDER=mock`, health check `/health`, and Swagger UI at `/docs`).
 - **Interactive API Docs (local/container):** `http://localhost:8001/docs`
 
 ```mermaid
