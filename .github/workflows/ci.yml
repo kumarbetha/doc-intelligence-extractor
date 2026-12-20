@@ -19,8 +19,10 @@ jobs:
           python -m pip install --upgrade pip
           pip install fastapi uvicorn pydantic python-multipart pytest httpx ruff
       - name: Lint
-        run: ruff check src tests eval
+        run: ruff check --select E,F,W src tests eval
       - name: Run unit & API tests
-        run: pytest -v
+        env:
+          PYTHONPATH: .
+        run: python -m pytest -v
       - name: Run field-level extraction accuracy eval
         run: python -m eval.run_eval --min-accuracy 0.90
