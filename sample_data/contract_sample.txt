@@ -1,0 +1,8 @@
+Master Services Agreement
+Vendor: Fabrikam Analytics LLC
+Client: Contoso Retail Corp
+Effective Date: 2026-01-15
+Expiration Date: 2027-01-14
+Total Value: $48,000.00
+Payment Terms: Quarterly in advance, Net 45
+WHEREAS both parties agree to maintain strict data confidentiality and termination requires 30 days written notice.

@@ -1,0 +1,12 @@
+services:
+  doc-extractor:
+    build: .
+    container_name: doc-intelligence-extractor
+    ports:
+      - "8001:8001"
+    env_file:
+      - .env.example
+    environment:
+      - LLM_PROVIDER=mock
+      - ENABLE_PII_REDACTION=true
+    restart: unless-stopped

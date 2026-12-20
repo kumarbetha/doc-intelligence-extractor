@@ -1,0 +1,35 @@
+[
+  {
+    "file": "invoice_sample.txt",
+    "expected": {
+      "doc_type": "invoice",
+      "parties.vendor": "Northwind Cloud Services",
+      "parties.customer": "Contoso Retail Corp",
+      "dates.document_date": "2026-03-01",
+      "dates.due_date": "2026-03-31",
+      "amounts.total": 1296.0,
+      "payment_terms": "Net 30"
+    }
+  },
+  {
+    "file": "contract_sample.txt",
+    "expected": {
+      "doc_type": "contract",
+      "parties.vendor": "Fabrikam Analytics LLC",
+      "parties.customer": "Contoso Retail Corp",
+      "dates.document_date": "2026-01-15",
+      "dates.due_date": "2027-01-14",
+      "amounts.total": 48000.0,
+      "payment_terms": "Quarterly in advance, Net 45"
+    }
+  },
+  {
+    "file": "financial_statement_sample.txt",
+    "expected": {
+      "doc_type": "financial_statement",
+      "parties.vendor": "Alpine Logistics Inc",
+      "dates.document_date": "2026-12-10",
+      "amounts.total": 950000.0
+    }
+  }
+]

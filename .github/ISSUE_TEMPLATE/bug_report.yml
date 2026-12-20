@@ -1,0 +1,10 @@
+name: Bug Report
+description: Report an extraction schema, OCR, classification, or tenant-isolation issue.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Issue Details (synthetic data only)
+    validations:
+      required: true

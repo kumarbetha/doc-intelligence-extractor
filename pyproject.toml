@@ -1,0 +1,13 @@
+[project]
+name = "doc-intelligence-extractor"
+version = "0.1.0"
+description = "FastAPI document intelligence pipeline with strict JSON schema extraction, map-reduce summarization, tenant isolation, and field-level accuracy eval."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

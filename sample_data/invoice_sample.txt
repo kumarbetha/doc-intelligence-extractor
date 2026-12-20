@@ -1,0 +1,11 @@
+Invoice #: INV-2026-1042
+Vendor: Northwind Cloud Services
+Bill To: Contoso Retail Corp
+Date: 2026-03-01
+Due Date: 2026-03-31
+Subtotal: $1,200.00
+Tax: $96.00
+Total: $1,296.00
+Payment Terms: Net 30
+Billing Contact: billing@northwind-example.com
+Account Ref: ACCT-88342190
